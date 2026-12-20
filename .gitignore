@@ -1,20 +1,5 @@
-# Byte-compiled / optimized / DLL files
+.venv/
 __pycache__/
 *.py[cod]
-*$py.class
-
-# Virtual environments
-.venv/
-venv/
-ENV/
-env/
-
-# IDE files
-.vscode/
-.idea/
-
-# Drivers
-.wdm/
-
-# Logs
-*.log
+.env
+.DS_Store
